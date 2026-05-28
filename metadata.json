@@ -1,0 +1,6 @@
+{
+  "name": "单词默写助手",
+  "description": "一个功能丰富的英语单词默写与拼写复习工具。支持拍照/上传图片导入单词以及手动输入导入。由 Gemini API 自动生成国际音标、中文释义和中英双语例句，提供科学的单词拼写默写、错词记录和错词本专项复习模式。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
